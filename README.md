@@ -34,6 +34,7 @@ python -m regsuite --dataset breast_cancer --report-only       # rebuild plots +
 * **Repeated holdout:** every variant is trained on the same 5 splits/initialisations, so differences are measured **paired by seed** (mean difference, 95% t-interval, p-value) instead of eyeballing noisy bar charts.
 * **Diagnostics generated automatically:** epoch of minimum validation loss, final-vs-minimum validation loss, generalisation gap, grid-edge warnings (best hyperparameter on the boundary of the search grid) and **underfitting detection** (training loss at chance level means the model is over-regularised).
 
+
 ## Layout
 ```
 regsuite/  data.py  nn.py  train.py  metrics.py  experiments.py  plots.py  report.py  __main__.py
