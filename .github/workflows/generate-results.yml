@@ -1,6 +1,9 @@
 name: Generate experiment results
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/generate-results.yml']
 permissions:
   contents: write
 jobs:
