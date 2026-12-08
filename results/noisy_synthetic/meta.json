@@ -26,10 +26,10 @@
       0.3
     ]
   },
-  "n_classes": 2,
   "split_sizes": {
     "train": 480,
     "val": 160,
     "test": 160
-  }
+  },
+  "n_classes": 2
 }
